@@ -1,0 +1,120 @@
+{
+  "checkpoint": "runs/capl-cnn-500k/best.pt",
+  "weights": "model-c21157fabc1b.bin",
+  "tensors": {
+    "spatial.0.weight": {
+      "shape": [
+        32,
+        12,
+        3,
+        3
+      ],
+      "offset": 0
+    },
+    "spatial.0.bias": {
+      "shape": [
+        32
+      ],
+      "offset": 3456
+    },
+    "spatial.2.layers.0.weight": {
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "offset": 3488
+    },
+    "spatial.2.layers.0.bias": {
+      "shape": [
+        32
+      ],
+      "offset": 12704
+    },
+    "spatial.2.layers.2.weight": {
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "offset": 12736
+    },
+    "spatial.2.layers.2.bias": {
+      "shape": [
+        32
+      ],
+      "offset": 21952
+    },
+    "spatial.3.layers.0.weight": {
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "offset": 21984
+    },
+    "spatial.3.layers.0.bias": {
+      "shape": [
+        32
+      ],
+      "offset": 31200
+    },
+    "spatial.3.layers.2.weight": {
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "offset": 31232
+    },
+    "spatial.3.layers.2.bias": {
+      "shape": [
+        32
+      ],
+      "offset": 40448
+    },
+    "backbone.0.weight": {
+      "shape": [
+        320,
+        525
+      ],
+      "offset": 40480
+    },
+    "backbone.0.bias": {
+      "shape": [
+        320
+      ],
+      "offset": 208480
+    },
+    "query.weight": {
+      "shape": [
+        64,
+        320
+      ],
+      "offset": 208800
+    },
+    "query.bias": {
+      "shape": [
+        64
+      ],
+      "offset": 229280
+    },
+    "candidate.weight": {
+      "shape": [
+        64,
+        320
+      ],
+      "offset": 229344
+    },
+    "candidate.bias": {
+      "shape": [
+        64
+      ],
+      "offset": 249824
+    }
+  }
+}
